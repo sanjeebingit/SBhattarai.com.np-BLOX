@@ -41,8 +41,8 @@ header:
       filename: "logo.svg"
     button:
       enable: true
-      text: "Get Started"
-      url: "https://hugoblox.com/templates/details/docs/"
+      text: "Know about me"
+      url: "https://www.sanjeeb.name.np/"
     show_search: true
     show_theme_chooser: true
 
