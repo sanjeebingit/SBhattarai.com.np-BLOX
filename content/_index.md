@@ -10,8 +10,8 @@ design:
 sections:
   - block: hero
     content:
-      title: Documentation site curated by Sanjeeb Bhattarai
-      text: The easy, no-code technical documentation solution your users will love 🎉
+      title: SBhattarai Documention Site
+      text: The easy, technical documentation solution you will love 🎉
       primary_action:
         text: curated by Sanjeeb Bhattarai
         url: https://www.sanjeeb.name.np/
