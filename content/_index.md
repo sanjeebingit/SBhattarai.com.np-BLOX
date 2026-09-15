@@ -14,7 +14,7 @@ sections:
       text: The easy, technical documentation solution you will love 🎉
       primary_action:
         text: curated by Sanjeeb Bhattarai
-        url: https://www.sanjeeb.name.np/
+        url: https://sanjeeb.name.np/
         icon: rocket-launch
       secondary_action:
         text: Read the docs
