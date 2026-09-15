@@ -42,7 +42,7 @@ header:
     button:
       enable: true
       text: "Know about me"
-      url: "https://www.sanjeeb.name.np/"
+      url: "https://sanjeeb.name.np/"
     show_search: true
     show_theme_chooser: true
 
