@@ -8,9 +8,6 @@ main:
   - name: Documentation
     url: docs/
     weight: 20
-  - name:FRTC-Madhesh-Forest-Mapping 
-    url: FMFM/
-    weight: 30
 #  - name: Showcase
 #    url: showcase/
 #    weight: 40
