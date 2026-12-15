@@ -16,6 +16,6 @@
   command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
 
 [[plugins]]
-  package = "netlify-plugin-hugo-cache-resources"
+  package = "hugo mod clean && hugo --gc --minify -b $URL && npx pagefind --source 'public'"
   [plugins.inputs]
     debug = true
