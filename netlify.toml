@@ -5,8 +5,10 @@
 [build.environment]
   HUGO_VERSION = "0.139.0"     # set this to the Hugo version you use locally (run: hugo version)
   HUGO_ENV = "production"
+  GO_VERSION = "1.21.5"
   NODE_VERSION = "20"
-
+  HUGO_ENABLEGITINFO = "true"
+  
 [context.deploy-preview]
   command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL && npx -y pagefind --site public"
 
