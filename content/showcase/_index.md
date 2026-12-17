@@ -1,8 +1,7 @@
 ---
-title: Showcase
-description: "Docs websites powered by Hugo Blox."
-type: landing
-
+title: ...
+date: 2025-01-15
+---
 
 
 sections:
